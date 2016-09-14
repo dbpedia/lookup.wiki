@@ -10,10 +10,10 @@ Please make sure you have read the Developer's Certificate of Origin, further do
 4. Make changes and commit them to this branch.
   * Please commit regularly in small batches of things "that go together" (for example, changing a constructor and all the instance creating calls). Putting a huge batch of changes in one commit is bad for code reviews.
   * In the commit messages, summarize the commit in the first line using not more than 70 characters. Leave one line blank and describe the details in the following lines, preferably in bullet points, like in [7776e31...](https://github.com/dbpedia-spotlight/dbpedia-spotlight/commit/7776e314d4363c4254e921998b0165a43782589c).
-5. When you are done with a bugfix or feature, `rebase` your branch onto `lookup/master` (`git pull --rebase origin master`, where `origin` is the name of the official spotlight remote). Resolve possible conflicts and commit.
+5. When you are done with a bugfix or feature, `rebase` your branch onto `lookup/master` (`git pull --rebase origin master`, where `origin` is the name of the official lookup remote). Resolve possible conflicts and commit.
 6. Push your branch to GitHub (`git push upstream fix-RestApiParams`), where `upstream` is the name of your remote.
 7. Send a pull request from your feature branch into `lookup/master` via GitHub. 
-  * In the description (not in the title), mention the associated issue(s) (for example, _"Fixes #123 by ..."_ for issue number 123, the `#` sign allows you to point to specific issues in spotlight).
+  * In the description (not in the title), mention the associated issue(s) (for example, _"Fixes #123 by ..."_ for issue number 123, the `#` sign allows you to point to specific issues in lookup).
   * Your changes will be reviewed and discussed on GitHub.
   * In addition, [Travis-CI](http://about.travis-ci.org/) will test if the merged version passes the build.
   * If there are further changes you need to make, because Travis said the build fails or because somebody caught something you overlooked, go back to item 4. Stay on the same branch (if it is still related to the same issue). GitHub will add the new commits to the same pull request.
@@ -33,7 +33,7 @@ More tips:
 - Get help with the [Maven build](Build-from-Source-with-Maven) or another form of [installation](Installation).
 - [Download](Downloads) some data to work with.
 - How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
-- Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbp-spotlight-users@lists.sourceforge.net.
+- Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbpedia=users@lists.sourceforge.net.
 
 ### Important: Developer's Certificate of Origin
 By sending a pull request to the [main lookup repository](https://github.com/dbpedia/lookup) on GitHub, you implicitly accept the following:
