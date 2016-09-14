@@ -33,7 +33,7 @@ More tips:
 - Get help with the [Maven build](Build-from-Source-with-Maven) or another form of [installation](Installation).
 - [Download](Downloads) some data to work with.
 - How to run [from Scala/Java](Run-from-Java-or-Scala) or [from a JAR](Run-from-a-JAR).
-- Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list dbpedia=users@lists.sourceforge.net.
+- Having different troubles? Check the [troubleshooting page](Troubleshooting) or write a mail to the list  dbpedia-discussion@lists.sourceforge.net.
 
 ### Important: Developer's Certificate of Origin
 By sending a pull request to the [main lookup repository](https://github.com/dbpedia/lookup) on GitHub, you implicitly accept the following:
@@ -68,7 +68,7 @@ By sending a pull request to the [main lookup repository](https://github.com/dbp
 
 ## Other ways to contribute
 
-If you think you can contribute in any other way, please send us an e-mail at dbpedia-users@lists.sourceforge.net. You could
+If you think you can contribute in any other way, please send us an e-mail at  dbpedia-discussion@lists.sourceforge.net. You could
 
 * contribute a new language version
 * contribute evaluation data
