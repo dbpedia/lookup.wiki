@@ -4,7 +4,7 @@ We will base our development guidelines on [GitFlow](http://nvie.com/posts/a-suc
 If you have an idea for a new feature, make an issue first, assign yourself to it, then start working.  
 Please make sure you have read the Developer's Certificate of Origin, further down on this page!
 
-1. Fork the [main lookup repository](https://github.com/dbpedia/lookup/issues) on GitHub.
+1. Fork the [main lookup repository](https://github.com/dbpedia/lookup) on GitHub.
 2. Clone this fork onto your machine (`git clone <your_repo_url_on_github>`).
 3. From the latest revision of the development branch, make a new feature branch from the latest revision. Name the branch something meaningful, for example _fix-RestApiParams_ (`git checkout development -b fix-RestApiParams`).
 4. Make changes and commit them to this branch.
