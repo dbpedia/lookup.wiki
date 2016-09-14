@@ -74,3 +74,5 @@ If you think you can contribute in any other way, please send us an e-mail at  d
 * contribute evaluation data
 * contribute infrastructure
 * donate
+
+*Disclaimer:* this page is a copy from DBpedia Spotlight contributing page. Thanks that team to provide it to us.
